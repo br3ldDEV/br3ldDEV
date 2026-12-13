@@ -1,4 +1,4 @@
-## Hi there 👋
+<img width="800" height="224" alt="profile_banner" src="https://github.com/user-attachments/assets/6b85eacc-116e-4e6b-87a7-45f03cb478d5" />
 
 <!--
 **br3ldDEV/br3ldDEV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
